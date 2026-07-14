@@ -1,0 +1,18 @@
+Machine Learning Engineer
+
+We are looking for a skilled Machine Learning Engineer with 3+ years of experience to join our team.
+
+Responsibilities:
+- Build, train, and deploy machine learning models.
+- Work closely with data scientists to optimize pipelines.
+- Develop NLP and computer vision solutions.
+- Collaborate using Agile methodologies.
+
+Requirements:
+- Bachelor or Master degree in Computer Science or related field.
+- Strong programming skills in Python and C++.
+- Experience with TensorFlow, PyTorch, and Scikit-learn.
+- Familiarity with NLP tools like spaCy and NLTK.
+- Experience deploying models to Cloud platforms (AWS, GCP).
+- Database knowledge (PostgreSQL, MongoDB).
+- Excellent communication and problem-solving skills.

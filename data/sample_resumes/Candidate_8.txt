@@ -1,0 +1,6 @@
+Candidate 8
+
+Experience: 3 years of experience in tech.
+Education: PhD.
+Skills: C++, Java, NLTK, Teamwork.
+Looking for new opportunities in Machine Learning.

@@ -1,0 +1,6 @@
+Diana Ross
+
+Backend Developer with 5 yrs experience.
+Education: Bachelor degree.
+Skills: Java, Spring, MySQL, MongoDB, AWS, Git, Communication.
+Building scalable REST APIs for microservices architecture.

@@ -1,0 +1,6 @@
+Candidate 6
+
+Experience: 6 years of experience in tech.
+Education: Bachelor.
+Skills: PostgreSQL, NLTK, PyTorch, AWS, Leadership, Teamwork, MongoDB, TensorFlow, Python.
+Looking for new opportunities in Machine Learning.

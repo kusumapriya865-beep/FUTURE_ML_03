@@ -1,0 +1,77 @@
+Category,Skill
+Programming Languages,python
+Programming Languages,java
+Programming Languages,c++
+Programming Languages,c#
+Programming Languages,javascript
+Programming Languages,typescript
+Programming Languages,ruby
+Programming Languages,php
+Programming Languages,swift
+Programming Languages,kotlin
+Programming Languages,go
+Programming Languages,rust
+Programming Languages,scala
+Programming Languages,r
+Programming Languages,sql
+Programming Languages,html
+Programming Languages,css
+Frameworks,react
+Frameworks,angular
+Frameworks,vue
+Frameworks,django
+Frameworks,flask
+Frameworks,spring
+Frameworks,laravel
+Frameworks,express
+Frameworks,asp.net
+Frameworks,fastapi
+Frameworks,next.js
+Frameworks,bootstrap
+Frameworks,tailwind
+Machine Learning,tensorflow
+Machine Learning,pytorch
+Machine Learning,scikit-learn
+Machine Learning,keras
+Machine Learning,xgboost
+Machine Learning,pandas
+Machine Learning,numpy
+Machine Learning,opencv
+Machine Learning,matplotlib
+Machine Learning,seaborn
+NLP,spacy
+NLP,nltk
+NLP,transformers
+NLP,bert
+NLP,gpt
+NLP,word2vec
+NLP,gensim
+NLP,llm
+NLP,langchain
+NLP,huggingface
+Cloud & DevOps,aws
+Cloud & DevOps,azure
+Cloud & DevOps,gcp
+Cloud & DevOps,docker
+Cloud & DevOps,kubernetes
+Cloud & DevOps,jenkins
+Cloud & DevOps,git
+Cloud & DevOps,ci/cd
+Cloud & DevOps,terraform
+Cloud & DevOps,ansible
+Database,mysql
+Database,mongodb
+Database,postgresql
+Database,sqlite
+Database,redis
+Database,oracle
+Database,cassandra
+Database,dynamodb
+Soft Skills,leadership
+Soft Skills,communication
+Soft Skills,problem solving
+Soft Skills,teamwork
+Soft Skills,time management
+Soft Skills,creativity
+Soft Skills,adaptability
+Soft Skills,critical thinking

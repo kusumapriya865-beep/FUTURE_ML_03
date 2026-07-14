@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+nltk
+spacy
+pdfplumber
+PyPDF2
+matplotlib
+jupyter

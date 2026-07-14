@@ -1,0 +1,6 @@
+Candidate 10
+
+Experience: 1 years of experience in tech.
+Education: Bachelor.
+Skills: Communication, Java, NLTK, PostgreSQL.
+Looking for new opportunities in Machine Learning.

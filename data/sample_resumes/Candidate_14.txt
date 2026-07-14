@@ -1,0 +1,6 @@
+Candidate 14
+
+Experience: 2 years of experience in tech.
+Education: Bachelor.
+Skills: spaCy, PostgreSQL, Leadership, React, C++, Python.
+Looking for new opportunities in Machine Learning.
